@@ -150,7 +150,6 @@ resource "google_dns_record_set" "dpi_ait_vc_ns" {
   ]
 }
 
-
 # DPI `dpi-demo` Subdelegation (NS)
 resource "google_dns_record_set" "dpi_demo_ns" {
   name         = "dpi-demo.dpi.ait.ac.th."
@@ -162,6 +161,20 @@ resource "google_dns_record_set" "dpi_demo_ns" {
     "ns-cloud-e2.googledomains.com.",
     "ns-cloud-e3.googledomains.com.",
     "ns-cloud-e4.googledomains.com."
+  ]
+}
+
+# DPI `sbk-hackathon` Subdelegation (NS)
+resource "google_dns_record_set" "dpi_sbk_hackathon_ns" {
+  name         = "sbk-hackathon.dpi.ait.ac.th."
+  managed_zone = google_dns_managed_zone.dpi_zone.name
+  type         = "NS"
+  ttl          = 300
+  rrdatas = [
+    "ns-1325.awsdns-37.org.",
+    "ns-940.awsdns-53.net.",
+    "ns-243.awsdns-30.com.",
+    "ns-1955.awsdns-52.co.uk."
   ]
 }
 
