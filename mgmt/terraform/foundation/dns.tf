@@ -164,17 +164,17 @@ resource "google_dns_record_set" "dpi_demo_ns" {
   ]
 }
 
-# DPI `sbk-hackathon` Subdelegation (NS)
-resource "google_dns_record_set" "dpi_sbk_hackathon_ns" {
-  name         = "sbk-hackathon.dpi.ait.ac.th."
+# DPI `sbk-hackathon-v1` Subdelegation (NS)
+resource "google_dns_record_set" "dpi_sbk_hackathon_v1_ns" {
+  name         = "sbk-hackathon-v1.dpi.ait.ac.th."
   managed_zone = google_dns_managed_zone.dpi_zone.name
   type         = "NS"
   ttl          = 300
   rrdatas = [
-    "ns-1325.awsdns-37.org.",
-    "ns-940.awsdns-53.net.",
-    "ns-243.awsdns-30.com.",
-    "ns-1955.awsdns-52.co.uk."
+    "ns-56.awsdns-07.com.",
+    "ns-1814.awsdns-34.co.uk.",
+    "ns-1193.awsdns-21.org.",
+    "ns-610.awsdns-12.net."
   ]
 }
 
